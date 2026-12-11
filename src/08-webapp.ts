@@ -166,7 +166,7 @@ app.post(
 
       return res
         .status(201)
-        .set("Location", publicUrl)
+        .set("Location", apiUrl)
         .type("png")
         .send(qrBuffer);
     } catch (error) {
